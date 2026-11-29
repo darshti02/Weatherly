@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Weatherly | Weather Information</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header class="header">
+            <div class="logo">
+                <span class="logo-icon">☀</span>
+                <h1>Weatherly</h1>
+            </div>
+
+            <p class="header-tagline">Your daily weather companion</p>
+        </header>
+
+        <main>
+
+            <section class="intro">
+                <p class="eyebrow">WEATHER INFORMATION</p>
+
+                <h2>Discover the weather<br>wherever you are.</h2>
+
+                <p class="intro-description">
+                    Get real-time weather updates for any city around the world.
+                </p>
+            </section>
+
+            <section class="search-section">
+
+                <form id="search-form">
+
+                    <div class="search-box">
+
+                        <span class="search-icon">⌕</span>
+
+                        <input
+                            type="text"
+                            id="city-input"
+                            placeholder="Search for a city..."
+                            autocomplete="off"
+                        >
+
+                        <button type="submit" id="search-button">
+                            Search
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </section>
+
+            <div id="status-message" class="status-message"
+                role="status" aria-live="polite"></div>
+
+            <section id="weather-section" class="weather-section hidden">
+
+                <div class="weather-header">
+
+                    <div>
+                        <p class="location-label">CURRENT WEATHER</p>
+                        <h2 id="city-name">City Name</h2>
+                        <p id="weather-date"></p>
+                    </div>
+
+                    <div class="weather-condition">
+                        <span id="weather-icon">☀️</span>
+                        <p id="weather-description">Sunny</p>
+                    </div>
+
+                </div>
+
+                <div class="temperature-section">
+
+                    <div class="temperature">
+                        <span id="temperature">--</span>
+                        <span class="degree">°C</span>
+                    </div>
+
+                    <p class="feels-like">
+                        Feels like <span id="feels-like">--</span>°C
+                    </p>
+
+                </div>
+
+                <div class="weather-cards">
+
+                    <div class="weather-card">
+                        <div class="card-icon">💧</div>
+                        <p>Humidity</p>
+                        <h3><span id="humidity">--</span>%</h3>
+                    </div>
+
+                    <div class="weather-card">
+                        <div class="card-icon">🌬️</div>
+                        <p>Wind Speed</p>
+                        <h3><span id="wind-speed">--</span> <small>km/h</small></h3>
+                    </div>
+
+                    <div class="weather-card">
+                        <div class="card-icon">🌡️</div>
+                        <p>Temperature</p>
+                        <h3><span id="card-temperature">--</span>°C</h3>
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+        <footer class="footer">
+            <p>Weatherly © 2026</p>
+            <p>Weather data powered by Open-Meteo</p>
+        </footer>
+
+    </div>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
